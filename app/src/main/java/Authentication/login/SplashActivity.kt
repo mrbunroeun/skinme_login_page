@@ -1,8 +1,10 @@
 package Authentication.login
 
+import android.content.Intent
 import android.graphics.Paint
 import android.os.Bundle
 import android.os.Handler
+import android.util.Log
 import android.view.View
 import android.widget.Button
 import android.widget.FrameLayout
@@ -19,7 +21,6 @@ class SplashActivity : AppCompatActivity() {
     private lateinit var loginLayout: View
     private lateinit var signupLayout: View
     private lateinit var resetLayout: View
-    private lateinit var successLayout: View
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -47,13 +48,13 @@ class SplashActivity : AppCompatActivity() {
         resetLayout.visibility = View.INVISIBLE
         container.addView(resetLayout)
 
-        successLayout = layoutInflater.inflate(R.layout.success_login_signup_reset, container, false)
-        successLayout.visibility = View.INVISIBLE
-        container.addView(successLayout)
-
         // Underline "Forget Password?" in login page
-        val forgetPassword = loginLayout.findViewById<TextView>(R.id.forget_password)
-        forgetPassword.paintFlags = forgetPassword.paintFlags or Paint.UNDERLINE_TEXT_FLAG
+        try {
+            val forgetPassword = loginLayout.findViewById<TextView>(R.id.forget_password)
+            forgetPassword.paintFlags = forgetPassword.paintFlags or Paint.UNDERLINE_TEXT_FLAG
+        } catch (e: Exception) {
+            Log.e("SplashActivity", "Error setting underline: ${e.message}")
+        }
 
         // Show login after splash
         Handler(mainLooper).postDelayed({
@@ -69,63 +70,64 @@ class SplashActivity : AppCompatActivity() {
     }
 
     private fun setupNavigation() {
-        // LOGIN -> SIGNUP
-        val loginToSignup = loginLayout.findViewById<TextView>(R.id.forget_password2) // "Sign Up"
-        loginToSignup.setOnClickListener {
-            loginLayout.visibility = View.GONE
-            signupLayout.visibility = View.VISIBLE
-        }
+        try {
+            // LOGIN -> SIGNUP
+            val loginToSignup = loginLayout.findViewById<TextView>(R.id.forget_password2)
+            loginToSignup?.setOnClickListener {
+                loginLayout.visibility = View.GONE
+                signupLayout.visibility = View.VISIBLE
+            }
 
+            // SIGNUP -> LOGIN
+            val signupToLogin = signupLayout.findViewById<TextView>(R.id.forget_password2)
+            signupToLogin?.setOnClickListener {
+                signupLayout.visibility = View.GONE
+                loginLayout.visibility = View.VISIBLE
+            }
 
-        // SIGNUP -> LOGIN
-        val signupToLogin = signupLayout.findViewById<TextView>(R.id.forget_password2) // "Log In"
-        signupToLogin.setOnClickListener {
-            signupLayout.visibility = View.GONE
-            loginLayout.visibility = View.VISIBLE
-        }
+            // LOGIN -> RESET PASSWORD
+            val forgetPassword = loginLayout.findViewById<TextView>(R.id.forget_password)
+            forgetPassword?.setOnClickListener {
+                loginLayout.visibility = View.GONE
+                resetLayout.visibility = View.VISIBLE
+            }
 
-        // LOGIN -> RESET PASSWORD
-        val forgetPassword = loginLayout.findViewById<TextView>(R.id.forget_password)
-        forgetPassword.setOnClickListener {
-            loginLayout.visibility = View.GONE
-            resetLayout.visibility = View.VISIBLE
-        }
+            // RESET PASSWORD -> LOGIN
+            val resetToLogin = resetLayout.findViewById<TextView>(R.id.login_link)
+            resetToLogin?.setOnClickListener {
+                resetLayout.visibility = View.GONE
+                loginLayout.visibility = View.VISIBLE
+            }
 
-        // RESET PASSWORD -> LOGIN
-        val resetToLogin = resetLayout.findViewById<TextView>(R.id.login_link)
-        resetToLogin.setOnClickListener {
-            resetLayout.visibility = View.GONE
-            loginLayout.visibility = View.VISIBLE
-        }
+            // BUTTONS -> NAVIGATE TO MAIN ACTIVITY
+            val loginButton = loginLayout.findViewById<Button>(R.id.button)
+            val signupButton = signupLayout.findViewById<Button>(R.id.button)
+            val resetButton = resetLayout.findViewById<Button>(R.id.button)
 
-        // BUTTONS -> SUCCESS PAGE
-        val loginButton = loginLayout.findViewById<Button>(R.id.button)
-        val signupButton = signupLayout.findViewById<Button>(R.id.button)
-        val resetButton = resetLayout.findViewById<Button>(R.id.button) // make sure id matches reset layout
+            val navigateToHome: (View) -> Unit = {
+                try {
+                    val intent = Intent(this@SplashActivity, MainActivity::class.java)
+                    startActivity(intent)
+                    finish() // Close the splash/login activity
+                } catch (e: Exception) {
+                    Log.e("SplashActivity", "Error navigating to MainActivity: ${e.message}")
+                }
+            }
 
-        val showSuccess: (View) -> Unit = {
-            loginLayout.visibility = View.GONE
-            signupLayout.visibility = View.GONE
-            resetLayout.visibility = View.GONE
-            successLayout.visibility = View.VISIBLE
-        }
-        // Google login icon
-        val googleLogin = loginLayout.findViewById<ImageView>(R.id.imageView5)
-        googleLogin.setOnClickListener { showSuccess(successLayout) }
+            // Google login icon
+            val googleLogin = loginLayout.findViewById<ImageView>(R.id.imageView5)
+            googleLogin?.setOnClickListener { navigateToHome(it) }
 
-        // Facebook login icon
-        val facebookLogin = loginLayout.findViewById<ImageView>(R.id.imageView6)
-        facebookLogin.setOnClickListener { showSuccess(successLayout) }
+            // Facebook login icon
+            val facebookLogin = loginLayout.findViewById<ImageView>(R.id.imageView6)
+            facebookLogin?.setOnClickListener { navigateToHome(it) }
 
-        loginButton.setOnClickListener(showSuccess)
-        signupButton.setOnClickListener(showSuccess)
-        resetButton.setOnClickListener(showSuccess)
+            loginButton?.setOnClickListener(navigateToHome)
+            signupButton?.setOnClickListener(navigateToHome)
+            resetButton?.setOnClickListener(navigateToHome)
 
-        // SUCCESS PAGE -> BACK TO LOGIN
-        val backButton = successLayout.findViewById<TextView>(R.id.textView9) // "Back"
-        backButton.setOnClickListener {
-            successLayout.visibility = View.GONE
-            loginLayout.visibility = View.VISIBLE
+        } catch (e: Exception) {
+            Log.e("SplashActivity", "Error in setupNavigation: ${e.message}")
         }
     }
 }

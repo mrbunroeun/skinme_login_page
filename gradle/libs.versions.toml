@@ -1,6 +1,6 @@
 #libs.version
 [versions]
-agp = "8.13.0"  # updated from 8.8.0
+agp = "8.13.2"  # updated from 8.8.0
 kotlin = "1.9.24"
 coreKtx = "1.16.0"
 junit = "4.13.2"
