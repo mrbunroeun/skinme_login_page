@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigateion_view">
+
+
+    <item android:id="@+id/AboutUsButton"
+        android:title="AboutUs"
+        android:icon="@drawable/ic_about_us"
+        />
+
+    <item android:id="@+id/ShopButton"
+        android:title="Shop"
+        android:icon="@drawable/ic_shop"
+        />
+
+        <item android:id="@+id/HomeButton"
+            android:title="Home"
+            android:icon="@drawable/ic_home"
+            />
+
+        <item android:id="@+id/BagButton"
+            android:title="Bag"
+            android:icon="@drawable/ic_bag"
+            />
+
+    <item android:id="@+id/FavoriteButton"
+        android:title="Favorite"
+        android:icon="@drawable/ic_favorite"
+        />
+
+</menu>
