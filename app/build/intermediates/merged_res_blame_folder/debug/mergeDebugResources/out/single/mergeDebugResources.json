@@ -1,0 +1,362 @@
+[
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_favorite_border_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_favorite_border_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/xml_network_security_config.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_banner.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_banner.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_book_detail.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_fragment_home.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_payment.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-hdpi_google1.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-hdpi/google1.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_rounded_corners_bottom.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/rounded_corners_bottom.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/color_edit_text_color_state_list.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/color/edit_text_color_state_list.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-hdpi_facebook.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-hdpi/facebook.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_rounded_searchview_bg.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/rounded_searchview_bg.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-hdpi_logo.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-hdpi/logo.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_category1.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_category1.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_shopping_cart_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_shopping_cart_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_author_book.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_author_book.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/font_robotbold.ttf.flat",
+        "source": "edu.rupp.firstite.app-main-6:/font/robotbold.ttf"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_search.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_search.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_author_information.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_author_information.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_home.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/home.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_category2.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_category2.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-hdpi_ic_password.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-hdpi/ic_password.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_toolbar.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/toolbar.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_person_3_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_person_3_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_fragment_search.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_avarta1.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/avarta1.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-xhdpi_ic_password.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-xhdpi/ic_password.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-hdpi_ic_email.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-hdpi/ic_email.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-hdpi_mky.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-hdpi/mky.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_block_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_block_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_elibra.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/elibra.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_main_sign_up2.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_main_sign_up2.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_search.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/search.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-xhdpi_ic_email.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-xhdpi/ic_email.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_keyboard_arrow_down_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_keyboard_arrow_down_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_homesearch.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/homesearch.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_toast_success.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/toast_success.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-mdpi_ic_password.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-mdpi/ic_password.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_rounded_author_background.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/rounded_author_background.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_shopping_bag_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_shopping_bag_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_logo_screen.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_logo_screen.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_inactive_dot_background.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/inactive_dot_background.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_main_home_screen.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_main_home_screen.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_android.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/android.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_book_grid.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_book_grid.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-xxhdpi_ic_email.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-xxhdpi/ic_email.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_contacts_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_contacts_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_arrow_right_alt_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_arrow_right_alt_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/color_bottom_nav_icon_colors.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/color/bottom_nav_icon_colors.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-xxhdpi_ic_password.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-xxhdpi/ic_password.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_fragment_logout.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_logout.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_failed.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/failed.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_fragment_carts.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_carts.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_button_background_white.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/button_background_white.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_creditcard.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/creditcard.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_book_pdf.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_book_pdf.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_activity_your_book.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_your_book.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_border_edit_text.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/border_edit_text.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_dot_background.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/dot_background.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_toast_failure.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/toast_failure.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_baseline_notifications_24.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/baseline_notifications_24.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_your_book.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_your_book.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-anydpi_ic_email.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-anydpi/ic_email.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_book_grid.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_book_grid.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_pp1.jpg.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/pp1.jpg"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-anydpi_ic_password.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-anydpi/ic_password.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_backicony.jpg.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/backicony.jpg"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_rounded_top_author.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/rounded_top_author.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_fragment_author.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_author.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/menu_bottom_nav_menu.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_author_list.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_author_list.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/layout_view_holder_cart.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_cart.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable-mdpi_ic_email.png.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable-mdpi/ic_email.png"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_success.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/success.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "edu.rupp.firstite.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-debug-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "edu.rupp.firstite.app-main-6:/mipmap-xxhdpi/ic_launcher.webp"
+    }
+]

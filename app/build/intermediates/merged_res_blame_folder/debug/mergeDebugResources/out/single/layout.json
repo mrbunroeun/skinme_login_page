@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/fragment_home.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/toolbar.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/toolbar.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_category1.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_category1.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_banner.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_banner.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/fragment_logout.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_logout.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_search.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_search.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_book_grid.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_book_grid.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_book_grid.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_book_grid.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_main_home_screen.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_main_home_screen.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_your_book.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_your_book.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/toast_success.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/toast_success.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_your_book.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_your_book.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/fragment_search.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/fragment_carts.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_carts.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_payment.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_author_list.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_author_list.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_author_book.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_author_book.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_category2.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_category2.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_logo_screen.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_logo_screen.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_book_detail.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_book_pdf.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_book_pdf.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/view_holder_cart.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/view_holder_cart.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_main_sign_up2.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_main_sign_up2.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/activity_author_information.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/activity_author_information.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/toast_failure.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/toast_failure.xml"
+    },
+    {
+        "merged": "edu.rupp.firstite.app-mergeDebugResources-3:/layout/fragment_author.xml",
+        "source": "edu.rupp.firstite.app-main-6:/layout/fragment_author.xml"
+    }
+]

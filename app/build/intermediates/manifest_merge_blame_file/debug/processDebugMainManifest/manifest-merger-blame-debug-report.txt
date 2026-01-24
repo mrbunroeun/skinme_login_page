@@ -1,0 +1,201 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="edu.rupp.firstite"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="30"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.WAKE_LOCK" />
+12-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:6:5-68
+12-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:6:22-65
+13
+14    <permission
+14-->[androidx.core:core:1.9.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c91d2fd85f67fbb5332acc11f0ed8df2\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+15        android:name="edu.rupp.firstite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.9.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c91d2fd85f67fbb5332acc11f0ed8df2\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.9.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c91d2fd85f67fbb5332acc11f0ed8df2\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="edu.rupp.firstite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.9.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c91d2fd85f67fbb5332acc11f0ed8df2\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.9.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c91d2fd85f67fbb5332acc11f0ed8df2\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:8:5-54:19
+21        android:allowBackup="true"
+21-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:9:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.9.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c91d2fd85f67fbb5332acc11f0ed8df2\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+23        android:dataExtractionRules="@xml/data_extraction_rules"
+23-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:10:9-65
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:fullBackupContent="@xml/backup_rules"
+26-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:11:9-54
+27        android:icon="@mipmap/ic_launcher"
+27-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:12:9-43
+28        android:label="@string/app_name"
+28-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:13:9-41
+29        android:roundIcon="@mipmap/ic_launcher_round"
+29-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:14:9-54
+30        android:supportsRtl="true"
+30-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:15:9-35
+31        android:testOnly="true"
+32        android:theme="@style/Theme.FirstITE"
+32-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:16:9-46
+33        android:usesCleartextTraffic="true" >
+33-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:17:9-44
+34        <activity
+34-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:19:9-21:40
+35            android:name="edu.rupp.firstite.YourBook.YourBookActivity"
+35-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:20:13-54
+36            android:exported="false" />
+36-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:21:13-37
+37        <activity
+37-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:22:9-24:40
+38            android:name="edu.rupp.firstite.Home_screen.BookPdfActivity"
+38-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:23:13-56
+39            android:exported="false" />
+39-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:24:13-37
+40        <activity
+40-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:25:9-27:40
+41            android:name="edu.rupp.firstite.payment_screen.PaymentActivity"
+41-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:26:13-59
+42            android:exported="false" />
+42-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:27:13-37
+43        <activity
+43-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:28:9-30:40
+44            android:name="edu.rupp.firstite.Home_screen.BookGridActivity"
+44-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:29:13-57
+45            android:exported="false" />
+45-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:30:13-37
+46        <activity
+46-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:31:9-33:40
+47            android:name="edu.rupp.firstite.Home_screen.BookDetailActivity"
+47-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:32:13-59
+48            android:exported="false" />
+48-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:33:13-37
+49        <activity
+49-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:34:9-36:40
+50            android:name="edu.rupp.firstite.author_screen.AuthorInformationActivity"
+50-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:35:13-68
+51            android:exported="false" />
+51-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:36:13-37
+52        <activity
+52-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:37:9-39:40
+53            android:name="edu.rupp.firstite.buttomNavigationBar.MainActivityHomeScreen"
+53-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:38:13-71
+54            android:exported="false" />
+54-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:39:13-37
+55        <activity
+55-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:40:9-42:40
+56            android:name="edu.rupp.firstite.signUp_Screen.MainActivitySignUp"
+56-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:41:13-61
+57            android:exported="false" />
+57-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:42:13-37
+58        <activity
+58-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:43:9-51:20
+59            android:name="edu.rupp.firstite.Logo_screen.LogoActivity"
+59-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:44:13-53
+60            android:exported="true" >
+60-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:45:13-36
+61            <intent-filter>
+61-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:46:13-50:29
+62                <action android:name="android.intent.action.MAIN" />
+62-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:47:17-69
+62-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:47:25-66
+63
+64                <category android:name="android.intent.category.LAUNCHER" />
+64-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:49:17-77
+64-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:49:27-74
+65            </intent-filter>
+66        </activity>
+67        <activity android:name="edu.rupp.firstite.signIn_Screen.MainActivity" />
+67-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:52:9-64
+67-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:52:19-61
+68        <activity android:name="edu.rupp.firstite.appBar_screen.ToolbarActivity" />
+68-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:53:9-67
+68-->C:\1.drive D\1.1.0 ITE YEAR 4 SEMESTER 1\1. MAD 2( android studio)\1 SKIN.ME application\android_mobile_project\app\src\main\AndroidManifest.xml:53:19-64
+69
+70        <provider
+70-->[com.squareup.picasso:picasso:2.71828] C:\Users\U-ser\.gradle\caches\8.13\transforms\a20b52ea12e64b4507c1c003c959f98a\transformed\picasso-2.71828\AndroidManifest.xml:8:9-11:40
+71            android:name="com.squareup.picasso.PicassoProvider"
+71-->[com.squareup.picasso:picasso:2.71828] C:\Users\U-ser\.gradle\caches\8.13\transforms\a20b52ea12e64b4507c1c003c959f98a\transformed\picasso-2.71828\AndroidManifest.xml:9:13-64
+72            android:authorities="edu.rupp.firstite.com.squareup.picasso"
+72-->[com.squareup.picasso:picasso:2.71828] C:\Users\U-ser\.gradle\caches\8.13\transforms\a20b52ea12e64b4507c1c003c959f98a\transformed\picasso-2.71828\AndroidManifest.xml:10:13-72
+73            android:exported="false" />
+73-->[com.squareup.picasso:picasso:2.71828] C:\Users\U-ser\.gradle\caches\8.13\transforms\a20b52ea12e64b4507c1c003c959f98a\transformed\picasso-2.71828\AndroidManifest.xml:11:13-37
+74        <provider
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+75            android:name="androidx.startup.InitializationProvider"
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+76            android:authorities="edu.rupp.firstite.androidx-startup"
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+77            android:exported="false" >
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+78            <meta-data
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+79                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+80                android:value="androidx.startup" />
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\c863a7793cf2ea3c72c9c5dbf3056850\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+81            <meta-data
+81-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\U-ser\.gradle\caches\8.13\transforms\a871f7997b8801fc91c01156e1a9364b\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+82-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\U-ser\.gradle\caches\8.13\transforms\a871f7997b8801fc91c01156e1a9364b\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+83                android:value="androidx.startup" />
+83-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\U-ser\.gradle\caches\8.13\transforms\a871f7997b8801fc91c01156e1a9364b\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+84            <meta-data
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+86                android:value="androidx.startup" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+87        </provider>
+88
+89        <receiver
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+90            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+91            android:directBootAware="false"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+92            android:enabled="true"
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+93            android:exported="true"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+94            android:permission="android.permission.DUMP" >
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+96                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+99                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+102                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+103            </intent-filter>
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+105                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\U-ser\.gradle\caches\8.13\transforms\8ed215abcfa1c5734bbf5127624499ab\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+106            </intent-filter>
+107        </receiver>
+108    </application>
+109
+110</manifest>

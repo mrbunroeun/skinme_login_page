@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/_15dp"
+    android:layout_marginBottom="@dimen/_30dp"
+    android:layout_marginLeft="@dimen/_10dp"
+    android:layout_marginRight="@dimen/_20dp">
+
+    <ImageView
+        android:id="@+id/bookAuthorImage"
+        android:layout_width="@dimen/_150dp"
+        android:layout_height="@dimen/_180dp"
+        android:layout_gravity="center_horizontal"
+        android:scaleType="centerCrop"
+        android:src="@drawable/elibra"
+        android:layout_marginLeft="@dimen/_5dp"
+        android:layout_marginRight="@dimen/_5dp"
+        android:layout_marginTop="@dimen/_20dp"
+        android:adjustViewBounds="true"/>
+
+    <TextView
+        android:id="@+id/txtBookAuthorTitle"
+        android:layout_gravity="center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textAppearance="?android:textAppearanceMedium"
+        android:text="@string/hello_author_book"
+        android:textSize="@dimen/_17sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+</LinearLayout>
